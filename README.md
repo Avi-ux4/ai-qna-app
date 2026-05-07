@@ -40,6 +40,16 @@ It supports file upload and query-based responses via REST APIs.
 This project demonstrates full-stack development skills including API development, frontend integration, and automated backend testing.
 
 ---
+## 📸 Screenshots
+
+### Upload Screen
+![Upload](screenshots/ai qa app.png)
+
+### Success Message
+![Success](screenshots/ai qa app.png)
+
+### Backend Response
+![Backend](screenshots/ai qa.png)
 
 ## 👨‍💻 Author
 Avi Vats
